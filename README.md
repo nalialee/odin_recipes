@@ -1,2 +1,2 @@
 # odin_recipes
-HTML project from Odin
+HTML project from Odin.
